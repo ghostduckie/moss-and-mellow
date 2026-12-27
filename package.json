@@ -1,0 +1,21 @@
+{
+  "name": "moss-and-mellow",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Moss & Mellow — a cozy idle bud farm and shop game.",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build.mjs",
+    "check": "node --check engine.js && node --check game.js && node --check server.mjs && node --check worker.js",
+    "icons": "node scripts/make-icons.mjs",
+    "desktop:build": "node scripts/desktop-build.mjs",
+    "android:build": "bash scripts/build-android.sh"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.8.2",
+    "sharp": "^0.34.5"
+  }
+}

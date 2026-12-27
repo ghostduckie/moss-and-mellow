@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Moss &amp; Mellow — A Cozy Bud Farm &amp; Shop</title>
+  <meta name="description" content="Moss & Mellow is a cozy idle game about growing gentle cannabis strains, trimming buds, and running a warm little neighborhood shop.">
+  <meta name="theme-color" content="#f3e9d6">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="preload" href="assets/fonts/fraunces-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/nunito-latin.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="ambient" aria-hidden="true">
+    <span class="blob blob-a"></span>
+    <span class="blob blob-b"></span>
+    <span class="blob blob-c"></span>
+  </div>
+
+  <div class="app">
+    <header class="topbar" id="topbar" aria-label="Your progress"></header>
+
+    <main class="layout">
+      <section class="card garden-card" id="garden-card" aria-label="The greenhouse"></section>
+
+      <aside class="card side-card" aria-label="Shop, upgrades, strains, and journal">
+        <div class="tabs" id="tabs" role="tablist" aria-label="Shop, upgrades, strains, and journal"></div>
+        <div class="side-body" id="side-body"></div>
+      </aside>
+    </main>
+
+    <footer class="footnote">
+      <span class="footnote-leaf" aria-hidden="true">✦</span>
+      <span>A slow little idle game. Your garden and crew keep working while you are away, for up to 8 cozy hours.</span>
+    </footer>
+  </div>
+
+  <div id="toasts" class="toasts" role="status" aria-live="polite"></div>
+  <div id="fx" class="fx-layer" aria-hidden="true"></div>
+  <div id="modal-root"></div>
+
+  <div class="title-screen" id="title-screen" hidden>
+    <div class="title-street" id="title-street" aria-hidden="true">
+      <div class="title-tile title-tile-room"><div class="room-wrap" id="title-scene-room" data-layout="compact"></div></div>
+      <div class="title-tile title-tile-kitchen"><div class="room-wrap kitchen-wrap" id="title-scene-kitchen" data-layout="compact"></div></div>
+      <div class="title-tile title-tile-rollery"><div class="room-wrap rollery-wrap" id="title-scene-rollery" data-layout="compact"></div></div>
+      <div class="title-tile title-tile-headshop"><div class="room-wrap headshop-wrap" id="title-scene-headshop" data-layout="compact"></div></div>
+      <div class="title-tile title-tile-lounge"><div class="room-wrap lounge-wrap" id="title-scene-lounge" data-layout="compact"></div></div>
+      <div class="title-tile title-tile-room2"><div class="room-wrap" id="title-scene-room-2" data-layout="compact"></div></div>
+    </div>
+    <div class="title-veil" aria-hidden="true"></div>
+    <div class="title-content">
+      <div class="title-panel">
+        <div class="title-hero">
+          <span class="title-kicker">A cozy bud farm &amp; shop</span>
+          <h1 class="title-logo">Moss <span>&amp;</span> Mellow</h1>
+          <p class="title-tagline">No rush. Your garden is happy to wait.</p>
+        </div>
+        <nav class="title-menu" aria-label="Main menu">
+          <button class="btn title-btn is-primary" type="button" id="title-continue" data-action="title-continue">Continue</button>
+          <button class="btn title-btn" type="button" id="title-new" data-action="title-new">New Game</button>
+          <button class="btn title-btn" type="button" data-action="title-settings">Settings</button>
+          <button class="btn title-btn" type="button" data-action="title-help">How to Play</button>
+        </nav>
+        <p class="title-note" id="title-note" hidden></p>
+      </div>
+      <p class="title-credits">To the medicine of nature.</p>
+    </div>
+  </div>
+
+  <noscript>
+    <div class="noscript">Moss &amp; Mellow needs JavaScript to grow. Please turn it on and reload.</div>
+  </noscript>
+
+  <script type="module" src="game.js"></script>
+</body>
+</html>

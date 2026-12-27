@@ -1,0 +1,15 @@
+node_modules/
+dist/
+release/
+.data/
+.tmp/
+.site-id
+*.log
+.DS_Store
+
+# Build output for the Android app (game files are copied here by the build script)
+android/assets/
+android/build/
+
+# Signing keys stay private. Keep android/keystore safe: Android needs the same key for updates.
+android/keystore/
