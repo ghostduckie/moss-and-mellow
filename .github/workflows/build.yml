@@ -80,6 +80,7 @@ jobs:
       - name: Publish release files
         env:
           GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
           TAG: ${{ github.ref_name }}
         run: |
           ls -la artifacts
